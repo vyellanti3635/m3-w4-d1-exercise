@@ -1,0 +1,153 @@
+.main-layout {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+.collection_text {
+  background-color: #c85450;
+  color: #ffffff;
+  text-align: center;
+  font-family: 'Arial Black', Arial, sans-serif;
+  font-weight: bold;
+  line-height: 1.2;
+  font-size: 48px;
+  padding: 30px 0;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+.about_main.layout_padding {
+  padding: 50px 0;
+}
+.collection_section {
+  text-align: center;
+  margin-bottom: 40px;
+}
+.collection_section .container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+.collection_section .new_text {
+  font-family: 'Arial Black', Arial, sans-serif;
+  font-weight: bold;
+  line-height: 1.2;
+  font-size: 36px;
+  color: #0a0506;
+  margin-bottom: 20px;
+}
+.collection_section .new_text strong {
+  font-weight: bold;
+}
+.collection_section .consectetur_text {
+  font-family: Arial, sans-serif;
+  font-weight: normal;
+  line-height: 1.5;
+  font-size: 16px;
+  color: #666666;
+  max-width: 800px;
+  margin: 0 auto;
+  line-height: 1.6;
+}
+.collectipn_section_3 {
+  background-color: #e8e8e8;
+}
+.collectipn_section_3.layout_padding {
+  padding: 50px 0;
+}
+.collectipn_section_3 .container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+.collectipn_section_3 .racing_shoes .row {
+  display: flex;
+  align-items: center;
+}
+.collectipn_section_3 .racing_shoes .row .col-md-8 {
+  flex: 0 0 66.666667%;
+  max-width: 66.666667%;
+}
+.collectipn_section_3 .racing_shoes .row .col-md-8 .shoes-img3 {
+  text-align: center;
+}
+.collectipn_section_3 .racing_shoes .row .col-md-8 .shoes-img3 img {
+  max-width: 100%;
+  height: auto;
+}
+.collectipn_section_3 .racing_shoes .row .col-md-4 {
+  flex: 0 0 33.333333%;
+  max-width: 33.333333%;
+  padding-left: 30px;
+}
+.collectipn_section_3 .racing_shoes .row .col-md-4 .sale_text {
+  font-family: 'Arial Black', Arial, sans-serif;
+  font-weight: bold;
+  line-height: 1.2;
+  font-size: 36px;
+  color: #c85450;
+  margin-bottom: 20px;
+  line-height: 1.1;
+}
+.collectipn_section_3 .racing_shoes .row .col-md-4 .sale_text strong {
+  font-weight: bold;
+}
+.collectipn_section_3 .racing_shoes .row .col-md-4 .sale_text strong span {
+  color: #0a0506;
+}
+.collectipn_section_3 .racing_shoes .row .col-md-4 .number_text {
+  font-family: 'Arial Black', Arial, sans-serif;
+  font-weight: bold;
+  line-height: 1.2;
+  font-size: 48px;
+  color: #c85450;
+  margin-bottom: 30px;
+}
+.collectipn_section_3 .racing_shoes .row .col-md-4 .number_text strong {
+  font-weight: bold;
+}
+.collectipn_section_3 .racing_shoes .row .col-md-4 .number_text strong span {
+  color: #0a0506;
+}
+.collectipn_section_3 .racing_shoes .row .col-md-4 .seemore {
+  border: none;
+  padding: 12px 24px;
+  cursor: pointer;
+  font-weight: bold;
+  text-transform: uppercase;
+  background-color: #c85450;
+  color: #ffffff;
+  font-size: 16px;
+}
+.collectipn_section_3 .racing_shoes .row .col-md-4 .seemore:hover {
+  background-color: #ae3b37;
+  transition: background-color 0.3s ease;
+}
+.copyright {
+  background-color: #c85450;
+  color: #ffffff;
+  text-align: center;
+  font-family: Arial, sans-serif;
+  font-weight: normal;
+  line-height: 1.5;
+  font-size: 14px;
+  padding: 20px 0;
+}
+@media (max-width: 768px) {
+  .collection_text {
+    font-size: 36px;
+    padding: 20px 0;
+  }
+  .collectipn_section_3 .racing_shoes .row {
+    flex-direction: column;
+  }
+  .collectipn_section_3 .racing_shoes .row .col-md-8,
+  .collectipn_section_3 .racing_shoes .row .col-md-4 {
+    flex: 1;
+    max-width: 100%;
+    padding-left: 0;
+    margin-bottom: 30px;
+  }
+  .collectipn_section_3 .racing_shoes .row .col-md-4 {
+    text-align: center;
+  }
+}

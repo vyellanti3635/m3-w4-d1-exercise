@@ -1,0 +1,201 @@
+// Import other LESS files
+@import "colors.less";
+@import "fonts.less";
+
+// Mixins
+.center-text() {
+    text-align: center;
+}
+
+.padding-layout() {
+    padding: 50px 0;
+}
+
+.button-style() {
+    border: none;
+    padding: 12px 24px;
+    cursor: pointer;
+    font-weight: @bold;
+    text-transform: uppercase;
+}
+
+// Main Layout
+.main-layout {
+    margin: 0;
+    padding: 0;
+    font-family: @main-font;
+}
+
+// Collection Text Header
+.collection_text {
+    background-color: @primary-red;
+    color: @white;
+    .center-text();
+    .heading-style();
+    font-size: @large-heading;
+    padding: 30px 0;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+// About Main Section
+.about_main {
+    &.layout_padding {
+        .padding-layout();
+    }
+}
+
+// Collection Section
+.collection_section {
+    .center-text();
+    margin-bottom: 40px;
+    
+    .container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 15px;
+    }
+    
+    .new_text {
+        .heading-style();
+        font-size: @medium-heading;
+        color: @dark-text;
+        margin-bottom: 20px;
+        
+        strong {
+            font-weight: @bold;
+        }
+    }
+    
+    .consectetur_text {
+        .body-text-style();
+        font-size: @body-text;
+        color: @text-gray;
+        max-width: 800px;
+        margin: 0 auto;
+        line-height: 1.6;
+    }
+}
+
+// Collection Section 3
+.collectipn_section_3 {
+    background-color: @background-gray;
+    
+    &.layout_padding {
+        .padding-layout();
+    }
+    
+    .container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 15px;
+    }
+    
+    .racing_shoes {
+        .row {
+            display: flex;
+            align-items: center;
+            
+            .col-md-8 {
+                flex: 0 0 66.666667%;
+                max-width: 66.666667%;
+                
+                .shoes-img3 {
+                    text-align: center;
+                    
+                    img {
+                        max-width: 100%;
+                        height: auto;
+                    }
+                }
+            }
+            
+            .col-md-4 {
+                flex: 0 0 33.333333%;
+                max-width: 33.333333%;
+                padding-left: 30px;
+                
+                .sale_text {
+                    .heading-style();
+                    font-size: @medium-heading;
+                    color: @primary-red;
+                    margin-bottom: 20px;
+                    line-height: 1.1;
+                    
+                    strong {
+                        font-weight: @bold;
+                        
+                        span {
+                            color: @dark-text;
+                        }
+                    }
+                }
+                
+                .number_text {
+                    .heading-style();
+                    font-size: @large-heading;
+                    color: @primary-red;
+                    margin-bottom: 30px;
+                    
+                    strong {
+                        font-weight: @bold;
+                        
+                        span {
+                            color: @dark-text;
+                        }
+                    }
+                }
+                
+                .seemore {
+                    .button-style();
+                    background-color: @primary-red;
+                    color: @white;
+                    font-size: @body-text;
+                    
+                    &:hover {
+                        background-color: darken(@primary-red, 10%);
+                        transition: background-color 0.3s ease;
+                    }
+                }
+            }
+        }
+    }
+}
+
+// Copyright Footer
+.copyright {
+    background-color: @primary-red;
+    color: @white;
+    .center-text();
+    .body-text-style();
+    font-size: @small-text;
+    padding: 20px 0;
+}
+
+// Responsive Design
+@media (max-width: 768px) {
+    .collection_text {
+        font-size: @medium-heading;
+        padding: 20px 0;
+    }
+    
+    .collectipn_section_3 {
+        .racing_shoes {
+            .row {
+                flex-direction: column;
+                
+                .col-md-8,
+                .col-md-4 {
+                    flex: 1;
+                    max-width: 100%;
+                    padding-left: 0;
+                    margin-bottom: 30px;
+                }
+                
+                .col-md-4 {
+                    text-align: center;
+                }
+            }
+        }
+    }
+}

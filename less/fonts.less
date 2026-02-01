@@ -1,0 +1,27 @@
+// Font Variables
+@main-font: Arial, sans-serif;
+@heading-font: 'Arial Black', Arial, sans-serif;
+
+// Font Size Variables
+@large-heading: 48px;
+@medium-heading: 36px;
+@small-heading: 24px;
+@body-text: 16px;
+@small-text: 14px;
+
+// Font Weight Variables
+@bold: bold;
+@normal: normal;
+
+// Font Mixins
+.heading-style() {
+    font-family: @heading-font;
+    font-weight: @bold;
+    line-height: 1.2;
+}
+
+.body-text-style() {
+    font-family: @main-font;
+    font-weight: @normal;
+    line-height: 1.5;
+}
